@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hjerteblomsten</title>
+<meta name="description" content="Bliv mindet om mors dag og fars dag, find en blomsterhandler, og blad i turistbrochurerne der, hvor du er.">
+<meta name="theme-color" content="#7a0030">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hjerteblomsten">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="rose" viewBox="0 0 100 100">
+      <g fill="currentColor">
+        <circle cx="50" cy="20" r="20"/><circle cx="76" cy="35" r="20"/><circle cx="76" cy="65" r="20"/>
+        <circle cx="50" cy="80" r="20"/><circle cx="24" cy="65" r="20"/><circle cx="24" cy="35" r="20"/>
+        <circle cx="50" cy="50" r="34"/>
+      </g>
+      <g fill="none" stroke="rgba(70,0,25,.38)" stroke-width="3.2" stroke-linecap="round">
+        <path d="M50 51c-5-7 5-12 9-5s-5 16-15 11-8-22 7-26 28 9 23 26-26 25-41 12-12-38 7-49"/>
+        <path d="M14 40c-6 14-2 30 10 40M86 42c5 14 0 30-12 39M32 12c12-7 28-6 38 2"/>
+      </g>
+      <path d="M38 30c8-6 20-6 27 1" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="daisy" viewBox="0 0 100 100">
+      <g fill="currentColor">
+        <ellipse cx="50" cy="20" rx="10" ry="20"/><ellipse cx="50" cy="80" rx="10" ry="20"/>
+        <ellipse cx="20" cy="50" rx="20" ry="10"/><ellipse cx="80" cy="50" rx="20" ry="10"/>
+        <g transform="rotate(45 50 50)">
+          <ellipse cx="50" cy="20" rx="10" ry="20"/><ellipse cx="50" cy="80" rx="10" ry="20"/>
+          <ellipse cx="20" cy="50" rx="20" ry="10"/><ellipse cx="80" cy="50" rx="20" ry="10"/>
+        </g>
+      </g>
+      <circle cx="50" cy="50" r="15" fill="#f6b300"/><circle cx="46" cy="46" r="5" fill="#ffd95a"/>
+    </symbol>
+    <symbol id="tulip" viewBox="0 0 100 100">
+      <path d="M22 18c8 4 12 10 14 16 3-12 8-20 14-26 6 6 11 14 14 26 2-6 6-12 14-16 6 30 2 70-28 74C20 88 16 48 22 18z" fill="currentColor"/>
+      <path d="M50 12c-8 22-8 50 0 78M36 36c-2 20 2 40 10 52M64 36c2 20-2 40-10 52" fill="none" stroke="rgba(70,0,25,.3)" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 100 100">
+      <path d="M8 92C4 40 40 8 92 8 92 60 60 96 8 92z" fill="currentColor"/>
+      <path d="M12 88C36 60 60 36 86 14" fill="none" stroke="rgba(0,40,10,.35)" stroke-width="3"/>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 100 100">
+      <path d="M50 90C10 62 4 40 4 28 4 14 15 6 27 6c9 0 18 5 23 14C55 11 64 6 73 6c12 0 23 8 23 22 0 12-6 34-46 62z" fill="currentColor"/>
+    </symbol>
+    <symbol id="cherub" viewBox="0 0 100 100">
+      <g fill="#fff" stroke="#e9c7d6" stroke-width="2"><path d="M40 58C14 60 2 46 4 26c14 2 30 12 38 26zM60 58c26 2 38-12 36-32-14 2-30 12-38 26z"/><path d="M10 34c8 4 16 10 22 18M90 34c-8 4-16 10-22 18" fill="none"/></g>
+      <ellipse cx="50" cy="72" rx="17" ry="19" fill="#ffd3c2"/><path d="M33 74c10 8 24 8 34 0l-2 14c-8 8-22 8-30 0z" fill="#ff7fb6"/>
+      <circle cx="50" cy="38" r="18" fill="#ffdccc"/>
+      <g fill="#f5c842" stroke="#b8780a" stroke-width="1"><circle cx="34" cy="28" r="7"/><circle cx="42" cy="21" r="7"/><circle cx="52" cy="19" r="7"/><circle cx="61" cy="22" r="7"/><circle cx="67" cy="30" r="7"/></g>
+      <circle cx="40" cy="44" r="4" fill="#ff9cb8"/><circle cx="60" cy="44" r="4" fill="#ff9cb8"/>
+      <path d="M40 38q3-3 6 0M54 38q3-3 6 0M45 47q5 5 10 0" fill="none" stroke="#7a0030" stroke-width="2" stroke-linecap="round"/>
+      <path d="M50 84c-12-8-13-15-13-18 0-4 3-6 6-6 3 0 5 1 7 4 2-3 4-4 7-4 3 0 6 2 6 6 0 3-1 10-13 18z" fill="#e8002f" stroke="#fff" stroke-width="1.5"/>
+    </symbol>
+    <symbol id="dove" viewBox="0 0 100 70">
+      <path d="M6 40c14-20 34-22 48-12 8-16 22-24 40-24-6 16-16 26-28 32-4 18-22 26-40 22C18 56 10 50 6 40z" fill="#fff" stroke="#e9c7d6" stroke-width="2"/>
+      <path d="M40 34c10-18 24-24 40-24-8 14-20 22-34 26z" fill="#ffeef5" stroke="#e9c7d6" stroke-width="2"/>
+      <path d="M6 40l-6 2 7 3z" fill="#f5a400"/><circle cx="15" cy="37" r="2" fill="#4a0a2a"/>
+      <path d="M12 60c-7-5-8-9-8-11 0-3 2-4 4-4s3 1 4 3c1-2 2-3 4-3s4 1 4 4c0 2-1 6-8 11z" fill="#e8002f"/>
+    </symbol>
+    <symbol id="swan" viewBox="0 0 100 100">
+      <ellipse cx="62" cy="72" rx="30" ry="16" fill="#fff" stroke="#e9c7d6" stroke-width="2"/>
+      <path d="M52 66c14-14 30-12 40 2-12 6-28 6-40-2z" fill="#ffeef5" stroke="#e9c7d6" stroke-width="2"/>
+      <path d="M40 70C40 40 14 46 20 22" fill="none" stroke="#e9c7d6" stroke-width="13" stroke-linecap="round"/>
+      <path d="M40 70C40 40 14 46 20 22" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="21" cy="19" r="8" fill="#fff" stroke="#e9c7d6" stroke-width="1.5"/><path d="M27 16l12 6-12 3z" fill="#f5a400"/><circle cx="23" cy="17" r="1.6" fill="#4a0a2a"/>
+      <path d="M17 8l3-6 2 5 4-4 0 6z" fill="#f5c842" stroke="#b8780a" stroke-width="1"/>
+    </symbol>
+    <symbol id="fan" viewBox="0 0 100 100" overflow="visible"><g transform="rotate(-64 50 92)"><path d="M50 92C38 60 38 14 50 4 62 14 62 60 50 92z" fill="#ff5cab" stroke="#c4005f" stroke-width="1"/><path d="M50 90V12" stroke="#fff" stroke-width="1.5"/></g><g transform="rotate(64 50 92)"><path d="M50 92C38 60 38 14 50 4 62 14 62 60 50 92z" fill="#ff5cab" stroke="#c4005f" stroke-width="1"/><path d="M50 90V12" stroke="#fff" stroke-width="1.5"/></g><g transform="rotate(-48 50 92)"><path d="M50 92C38 60 38 14 50 4 62 14 62 60 50 92z" fill="#ff9ccc" stroke="#c4005f" stroke-width="1"/><path d="M50 90V12" stroke="#fff" stroke-width="1.5"/></g><g transform="rotate(48 50 92)"><path d="M50 92C38 60 38 14 50 4 62 14 62 60 50 92z" fill="#ff9ccc" stroke="#c4005f" stroke-width="1"/><path d="M50 90V12" stroke="#fff" stroke-width="1.5"/></g><g transform="rotate(-32 50 92)"><path d="M50 92C38 60 38 14 50 4 62 14 62 60 50 92z" fill="#ff5cab" stroke="#c4005f" stroke-width="1"/><path d="M50 90V12" stroke="#fff" stroke-width="1.5"/></g><g transform="rotate(32 50 92)"><path d="M50 92C38 60 38 14 50 4 62 14 62 60 50 92z" fill="#ff5cab" stroke="#c4005f" stroke-width="1"/><path d="M50 90V12" stroke="#fff" stroke-width="1.5"/></g><g transform="rotate(-16 50 92)"><path d="M50 92C38 60 38 14 50 4 62 14 62 60 50 92z" fill="#ffc4e0" stroke="#c4005f" stroke-width="1"/><path d="M50 90V12" stroke="#fff" stroke-width="1.5"/></g><g transform="rotate(16 50 92)"><path d="M50 92C38 60 38 14 50 4 62 14 62 60 50 92z" fill="#ffc4e0" stroke="#c4005f" stroke-width="1"/><path d="M50 90V12" stroke="#fff" stroke-width="1.5"/></g><g transform="rotate(0 50 92)"><path d="M50 92C38 60 38 14 50 4 62 14 62 60 50 92z" fill="#ff9ccc" stroke="#c4005f" stroke-width="1"/><path d="M50 90V12" stroke="#fff" stroke-width="1.5"/></g><circle cx="50" cy="91" r="6" fill="#ffe58a" stroke="#b8780a"/></symbol>
+    <pattern id="net" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H6M0 0V6" stroke="#4a0a2a" stroke-width="1.1"/></pattern>
+    <symbol id="lips" viewBox="0 0 100 100"><path d="M4 48C18 34 32 20 40 24c5 2 8 5 10 7 2-2 5-5 10-7 8-4 22 10 36 24C80 74 66 82 50 82S20 74 4 48z" fill="currentColor"/><path d="M14 49c14-4 24-5 36 0 12-5 22-4 36 0-14 4-24 6-36 5-12 1-22-1-36-5z" fill="#fff" opacity=".85"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 0 0-5.5-6.8V3.5a1.5 1.5 0 0 0-3 0v.7A7 7 0 0 0 5 11v5l-2 2v1h18v-1z"/></symbol>
+    <symbol id="i-ring" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.5-1 1-1h3.500c.6 0 1 .4 1 1 0 1.200.2 2.400.6 3.600.1.300 0 .7-.2 1z"/></symbol>
+    <symbol id="i-mik" viewBox="0 0 24 24"><path fill="currentColor" d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zM19 11a1 1 0 0 0-2 0 5 5 0 0 1-10 0 1 1 0 0 0-2 0 7 7 0 0 0 6 6.900V20H8.500a1 1 0 0 0 0 2h7a1 1 0 0 0 0-2H13v-2.100A7 7 0 0 0 19 11z"/></symbol>
+    <symbol id="i-sms" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-8l-5 4.500V17H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/><path fill="#fff" d="M12 14.500C8.500 12.200 7.500 10.700 7.500 9.200 7.500 7.900 8.500 7 9.700 7c.9 0 1.800.5 2.300 1.300C12.500 7.500 13.400 7 14.300 7c1.200 0 2.200.9 2.200 2.200 0 1.500-1 3-4.500 5.300z"/></symbol>
+    <symbol id="i-like" viewBox="0 0 24 24"><path fill="currentColor" d="M2 10h4v11H2zM8 21V10l4-8c1.700 0 2.800 1.300 2.500 3l-.7 4H20a2 2 0 0 1 2 2.400l-1.600 8A2 2 0 0 1 18.400 21z"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path fill="currentColor" d="M3 17.2V21h3.8L17.8 9.9l-3.7-3.7zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.7 3.7z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path fill="currentColor" d="M20.5 3l-.2.1L15 5.1 9 3 3.4 4.9a.5.5 0 0 0-.4.5V20.5a.5.5 0 0 0 .7.4L9 18.9l6 2.1 5.6-1.9a.5.5 0 0 0 .4-.5V3.5a.5.5 0 0 0-.5-.5zM15 19l-6-2.1V5l6 2.1z"/></symbol>
+  </defs>
+</svg>
+
+<div class="petals" aria-hidden="true"></div>
+
+<header class="bar">
+  <span class="brand"><svg aria-hidden="true"><use href="#rose"/></svg>Hjerteblomsten</span>
+  <button class="iconbtn" id="bigText" aria-pressed="false" aria-label="Stor tekst">Aa+</button>
+  <button class="iconbtn" id="jukebox" aria-pressed="false" aria-label="Spil en slager"><span class="record" aria-hidden="true"></span><span class="stop" aria-hidden="true">Stop</span></button>
+  <button class="iconbtn" id="aboutOpen" aria-label="Om appen">?</button>
+</header>
+<div class="marquee" aria-hidden="true"><div class="marquee__track">
+  <span>♥ Mor elsker dig højere end himlen ♥ ✿ Har du husket varmt tøj? ✿ ♥ Røde roser til mor ♥ ✿ Kom her, og få et kys mere ✿ ♥ Far kan også få en buket ♥ ✿ Ring hjem! Mor sidder klar ved telefonen ✿&nbsp;</span>
+  <span>♥ Mor elsker dig højere end himlen ♥ ✿ Har du husket varmt tøj? ✿ ♥ Røde roser til mor ♥ ✿ Kom her, og få et kys mere ✿ ♥ Far kan også få en buket ♥ ✿ Ring hjem! Mor sidder klar ved telefonen ✿&nbsp;</span>
+</div></div>
+
+<main>
+  <!-- ===== HUSK ===== -->
+  <section class="view" id="v-husk" data-view="husk">
+    <div class="hero" id="stage">
+      <div class="sunburst" aria-hidden="true"></div>
+      <div aria-hidden="true"><i class="spot spot--l"></i><i class="spot spot--r"></i><i class="drape drape--l"></i><i class="drape drape--r"></i>
+        <i class="valance"></i><i class="opening opening--l"></i><i class="opening opening--r"></i><svg class="crown" id="crown" viewBox="0 0 340 100"></svg><i class="ball"></i></div>
+      <div class="hero__heart">
+        <svg class="fan fan--l" aria-hidden="true"><use href="#fan"/></svg>
+        <svg class="fan fan--r" aria-hidden="true"><use href="#fan"/></svg>
+        <svg id="garland" viewBox="-22 -12 444 404" aria-hidden="true"></svg>
+        <div class="hero__text">
+          <p class="script">Til verdens bedste</p>
+          <h1>Mor <span>&amp;</span> Far</h1>
+        </div>
+        <svg class="cherub cherub--l" viewBox="0 0 100 100" overflow="visible" aria-hidden="true"><use href="#cherub"/><path d="M50 16C36 2 40-12 46-14c0 8 2 12 4 14 2-6 6-14 14-16 0 12-4 24-14 32z" fill="#ff2f92" stroke="#7a0030"/><path d="M34 19q16-10 32 0l-2 6q-14-7-28 0z" fill="#ffe58a" stroke="#b8780a"/></svg>
+        <svg class="cherub cherub--r" viewBox="0 0 100 100" overflow="visible" aria-hidden="true"><use href="#cherub"/><path d="M36 18V-6H64V18z" fill="#4a0a2a"/><path d="M36 10H64V16H36z" fill="#ff2f92"/><path d="M27 17H73V22H27z" fill="#4a0a2a"/><path d="M50 45c-4-3-9 0-12-2 1 6 8 7 12 4 4 3 11 2 12-4-3 2-8-1-12 2z" fill="#4a0a2a"/></svg>
+      </div>
+      <svg class="dove" aria-hidden="true"><use href="#dove"/></svg>
+      <div class="countdowns" id="countdowns"></div>
+      <p class="neon" aria-hidden="true"><span>Mor elsker mest</span></p>
+      <div class="love" id="love" aria-hidden="true"></div>
+    </div>
+    <div class="drip" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <div class="card" id="install" hidden>
+      <h2><span class="script">Læg mig på</span> hjemmeskærmen</h2>
+      <p class="lead">Så ligger Hjerteblomsten som en app på din iPhone: Tryk på <b>Del</b>-knappen nederst i Safari, og vælg <b>Føj til hjemmeskærm</b>.</p>
+      <button class="btn btn--ghost btn--wide" id="installHide">Det har jeg gjort</button>
+    </div>
+    <div class="card" id="morCard">
+      <h2><span class="script">Gør mor glad</span> lige nu</h2>
+      <div class="tiles">
+        <button class="tile" data-mor="ring"><svg aria-hidden="true"><use href="#i-ring"/></svg><b>Ring til mor</b></button>
+        <button class="tile" data-mor="tale"><svg aria-hidden="true"><use href="#i-mik"/></svg><b>Send en tale&shy;besked</b></button>
+        <button class="tile" data-mor="sms"><svg aria-hidden="true"><use href="#i-sms"/></svg><b>Sms til mor</b></button>
+        <button class="tile" data-mor="like"><svg aria-hidden="true"><use href="#i-like"/></svg><b>Like mors opslag</b></button>
+      </div>
+      <button class="link center" id="morEdit"></button>
+    </div>
+    <div class="card">
+      <h2><span class="script">Glem aldrig</span> den store dag</h2>
+      <p class="lead">Mor huskede din madpakke i tolv år. Nu er det din tur. Vi giver dig besked i god tid – hvert år.</p>
+      <div id="active"></div>
+      <h3 class="sub" id="formTitle">Vælg selv dag og tidspunkt</h3>
+      <form id="remindForm" novalidate>
+        <fieldset>
+          <legend>Hvem skal fejres?</legend>
+          <div class="pills">
+            <label class="pill"><input type="radio" name="who" value="mor" checked><span><i aria-hidden="true">♥ </i>Mor <small>2. søndag i maj</small></span></label>
+            <label class="pill"><input type="radio" name="who" value="far"><span><i aria-hidden="true">★ </i>Far <small>5. juni</small></span></label>
+            <label class="pill"><input type="radio" name="who" value="begge"><span><i aria-hidden="true">✿ </i>Begge <small>Dobbelt kærlighed</small></span></label>
+          </div>
+        </fieldset>
+        <label id="nameField">Hvad kalder du hende? <small>(valgfrit)</small>
+          <input type="text" name="name" maxlength="30" placeholder="fx Mutti" autocomplete="off" autocapitalize="words" enterkeyhint="done">
+        </label>
+        <label>Hvornår skal vi minde dig om det?
+          <select name="lead">
+            <option value="7">En uge før kl. 9</option>
+            <option value="3" selected>Tre dage før kl. 9</option>
+            <option value="1">Dagen før kl. 9</option>
+            <option value="0">Om morgenen på selve dagen</option>
+          </select>
+        </label>
+        <button class="btn btn--gold btn--wide" type="submit" id="remindSubmit"><i aria-hidden="true">♥ </i>Mind mig om det</button>
+        <p class="fine center">Du får også en besked på selve dagen. Når beskeden kommer, trykker du på den og lander hos blomsterhandlerne. Påmindelsen bor kun på din egen telefon.</p>
+      </form>
+      <details id="fodCard"><summary>Husk også mors fødselsdag</summary>
+        <div id="fodSet" hidden></div>
+        <form id="fodForm" novalidate>
+          <div class="two">
+            <label>Dag <select name="d"></select></label>
+            <label>Måned <select name="m"></select></label>
+          </div>
+          <label>Hvornår skal vi minde dig om det?
+            <select name="lead"><option value="7">En uge før</option><option value="3" selected>Tre dage før</option><option value="1">Dagen før</option><option value="0">På selve dagen</option></select>
+          </label>
+          <button class="btn btn--wide" id="fodSave">Husk mors fødselsdag</button>
+        </form>
+      </details>
+    </div>
+    <div class="card">
+      <h2><span class="script">Er du selv</span> mor eller far?</h2>
+      <p class="lead">Så husk bedstemor og bedstefar – og send et lille vink til ungerne. Helt uden bagtanker, naturligvis.</p>
+      <div class="chips" role="group" aria-label="Vink om">
+        <button class="chip" data-hint="mor" aria-pressed="true">Mors dag</button>
+        <button class="chip" data-hint="far" aria-pressed="false">Fars dag</button>
+      </div>
+      <button class="btn btn--wide" id="hintSend"><i aria-hidden="true">♥ </i>Send et vink til familien</button>
+    </div>
+    <div class="card" id="game">
+      <h2>Mors yndling</h2>
+      <p class="game__title" id="gameTitle"></p>
+      <ol class="steps" id="gameSteps"></ol>
+      <div class="meter" aria-hidden="true"><i id="gameBar"></i></div>
+      <p class="game__points" id="gamePoints"></p>
+      <h3>I dag har jeg gjort noget godt</h3>
+      <ul class="deeds" id="deedsDay"></ul>
+      <details class="more"><summary>Se flere gode gerninger</summary><ul class="deeds" id="deedsApp"></ul></details>
+      <h3 id="callLabel">Hvad er du for mor?</h3>
+      <div class="chips" role="group" aria-labelledby="callLabel">
+        <button class="chip" data-call="dreng">Mors dreng</button><button class="chip" data-call="pige">Mors pige</button>
+        <button class="chip" data-call="begge">Bland dem</button><button class="chip" data-call="ingen">Ingen af dem</button>
+      </div>
+      <button class="link" id="voice"></button>
+    </div>
+    <div class="card" id="jukecard">
+      <h2><span class="script">Syng med på</span> slagerne</h2>
+      <p class="lead">Fire rørstrømske numre til køkkengulvet. Boa er valgfrit, men anbefales.</p>
+      <div class="lights lights--arch"><div class="juke">
+        <span class="record record--big" aria-hidden="true"></span>
+        <div class="juke__screen" id="lyric">♪ Vælg en slager ♪</div>
+        <div id="songs"></div>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- ===== BLOMSTER ===== -->
+  <section class="view" id="v-blomster" data-view="blomster" hidden>
+    <div class="card">
+      <div class="swans" aria-hidden="true"><svg><use href="#swan"/></svg><svg class="beat"><use href="#heart"/></svg><svg class="flip"><use href="#swan"/></svg></div>
+      <h2><span class="script">Sig det med</span> blomster</h2>
+      <p class="lead">Vi binder ikke selv buketter. Vi sender dig kærligt videre til en blomsterhandler, der gør.</p>
+      <button class="btn btn--gold btn--wide" data-florist="naer"><i aria-hidden="true">✿ </i>Blomsterhandlere nær mig</button>
+      <h3 class="sub">Eller bestil på nettet</h3>
+      <div class="shops" id="shops"></div>
+    </div>
+    <div class="card">
+      <h2><span class="script">Hvad skal</span> der stå i vasen?</h2>
+      <p class="lead">Lidt inspiration, før du går ind i butikken.</p>
+      <div class="chips" role="group" aria-label="Vis idéer til">
+        <button class="chip" data-filter="alle" aria-pressed="true">Alle</button>
+        <button class="chip" data-filter="mor" aria-pressed="false">Til mor</button>
+        <button class="chip" data-filter="far" aria-pressed="false">Til far</button>
+      </div>
+      <div class="grid" id="ideas"></div>
+    </div>
+  </section>
+
+  <!-- ===== VERS ===== -->
+  <section class="view" id="v-vers" data-view="vers" hidden>
+    <div class="card" id="smsCard">
+      <h2><span class="script">Send mor en</span> sød sms</h2>
+      <p class="lead">Du får 25 mor-point pr. sms, op til tre om dagen. Ret gerne teksten til.</p>
+      <label>Din sms <textarea id="smsText" rows="4" maxlength="300"></textarea></label>
+      <button class="btn btn--gold btn--wide" id="smsSend">Send som sms</button>
+      <button class="btn btn--ghost btn--wide" id="smsNew">Vis en anden sms</button>
+    </div>
+    <div class="card" id="planCard">
+      <h2><span class="script">Helt af sig selv:</span> Søde sms'er</h2>
+      <p class="lead" id="planLead">Appen sender søde sms'er til mor på tilfældige tidspunkter mellem kl. 9 og 20. Så føles det, som om du lige kom til at tænke på hende.</p>
+      <form id="planForm" novalidate>
+        <label id="planPhone">Mors telefonnummer <input type="tel" name="phone" autocomplete="off" inputmode="tel" maxlength="20" placeholder="fx 12 34 56 78"></label>
+        <p class="err" id="planErr" role="alert" hidden>Skriv mors nummer med otte cifre.</p>
+        <label>Hvor mange sms'er? <select name="count"><option value="3">3</option><option value="5" selected>5</option><option value="7">7</option><option value="10">10</option></select></label>
+        <label>Inden for hvor lang tid? <select name="days"><option value="3">3 dage</option><option value="7" selected>7 dage</option><option value="14">14 dage</option><option value="30">30 dage</option></select></label>
+        <button class="btn btn--wide" id="planGo">Send dem automatisk</button>
+        <p class="fine">Det koster det samme som dine andre sms'er. Du kan se planen og stoppe den når som helst.</p>
+      </form>
+      <div id="plan" hidden></div>
+    </div>
+    <div class="card">
+      <h2><span class="script">Et lille vers</span> til kortet</h2>
+      <p class="lead">Mangler du ordene? Vi rimer gerne for dig. Helt uden blusel.</p>
+      <div class="chips" role="group" aria-label="Vers til">
+        <button class="chip" data-verse="mor" aria-pressed="true">Til mor</button>
+        <button class="chip" data-verse="far" aria-pressed="false">Til far</button>
+      </div>
+      <label>Navn på kortet
+        <input type="text" id="verseName" maxlength="30" placeholder="Mor" autocomplete="off" autocapitalize="words" enterkeyhint="done">
+      </label>
+      <label>Kærlig hilsen fra <small>(valgfrit)</small>
+        <input type="text" id="verseFrom" maxlength="40" placeholder="fx din Mads" autocomplete="off" autocapitalize="words" enterkeyhint="done">
+      </label>
+      <div class="gilt"><svg class="gilt__r" viewBox="0 0 100 80" aria-hidden="true"><use href="#leaf" x="50" y="2" width="38" height="38" color="#2f8f3e"/><use href="#leaf" x="2" y="44" width="32" height="32" color="#3da34d"/><use href="#rose" x="30" y="24" width="34" height="34" color="#ff5c8a"/><use href="#rose" x="2" y="4" width="46" height="46" color="#e8002f"/></svg><blockquote id="verse" aria-live="polite"></blockquote><i class="seal" aria-hidden="true">♥</i></div>
+      <p class="fine center" id="verseNo"></p>
+      <button class="btn btn--wide" id="verseNew"><i aria-hidden="true">✿ </i>Et nyt vers, tak</button>
+      <div class="two">
+        <button class="btn btn--gold" id="verseShare">Send verset</button>
+        <button class="btn btn--ghost" id="verseCopy">Kopiér</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OPLEV ===== -->
+  <section class="view" id="v-oplev" data-view="oplev" hidden>
+    <div class="card">
+      <h2><span class="script">Tag mor med på tur</span> Brochurehylden</h2>
+      <p class="lead">Alle de hyggelige turistbrochurer – samlet på én hylde, der hvor du er.</p>
+      <div class="where">
+        <label for="dest">Hvor skal I hen?</label>
+        <select id="dest"></select>
+        <button class="btn btn--gold" id="locate">Find nærmeste</button>
+      </div>
+      <p id="locMsg" class="msg center" role="status"></p>
+      <div class="chips chips--scroll" id="cats" role="group" aria-label="Filtrér brochurer"></div>
+      <h3 class="sub" id="rackTitle"></h3>
+      <div class="rack" id="rack"></div>
+      <button class="btn btn--wide" id="bagSend" hidden><i aria-hidden="true">♥ </i>Send tasken til familien</button>
+    </div>
+  </section>
+</main>
+
+<nav class="tabs" aria-label="Hovedmenu">
+  <a href="#husk" data-tab="husk"><svg aria-hidden="true"><use href="#i-bell"/></svg><span>Husk</span></a>
+  <a href="#blomster" data-tab="blomster"><svg aria-hidden="true"><use href="#rose"/></svg><span>Blomster</span></a>
+  <a href="#vers" data-tab="vers"><svg aria-hidden="true"><use href="#i-pen"/></svg><span>Vers</span></a>
+  <a href="#oplev" data-tab="oplev"><svg aria-hidden="true"><use href="#i-map"/></svg><span>Oplev</span></a>
+</nav>
+
+<dialog id="sheet" class="sheet" aria-labelledby="sheetTitle"></dialog>
+<div class="smack" id="smack">
+  <div class="smack__hit">
+    <svg class="smack__lips" viewBox="-3 15 106 73" aria-hidden="true">
+      <defs><radialGradient id="lg" cx="50%" cy="38%" r="62%"><stop offset="0" stop-color="#ff5a7a"/><stop offset=".5" stop-color="#e8002f"/><stop offset="1" stop-color="#9c0020"/></radialGradient></defs>
+      <path d="M4 48C18 34 32 20 40 24c5 2 8 5 10 7 2-2 5-5 10-7 8-4 22 10 36 24C80 74 66 84 50 84S20 74 4 48z" fill="url(#lg)" stroke="#7a0030" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M8 48.500c13-3 26-3 34 0 4 2 12 2 16 0 8-3 21-3 34 0" fill="none" stroke="#5c0018" stroke-width="3.400" stroke-linecap="round"/><path d="M44 50q6 5 12 0" fill="#5c0018"/>
+      <g fill="none" stroke="#7a0020" stroke-width=".9" stroke-linecap="round" opacity=".38"><path d="M30 30q2 6 1 11M39 27q3 7 2 13M61 27q-3 7-2 13M70 30q-2 6-1 11M27 62q3 6 8 9M38 63q2 8 5 13M62 63q-2 8-5 13M73 62q-3 6-8 9"/></g>
+      <path d="M30 66c10 8 28 9 39 1-7 11-32 12-39-1z" fill="#fff" opacity=".6"/><path d="M24 35q6-7 13-7-6 3-10 9z" fill="#fff" opacity=".65"/>
+    </svg>
+    <b class="smack__bang" id="smackBang" aria-hidden="true"></b>
+    <p class="smack__text" id="smackText" aria-live="assertive"></p>
+  </div>
+  <div class="finale" aria-hidden="true"><svg id="finale" viewBox="0 0 360 330"></svg><b id="finaleTitle"></b></div>
+  <div class="smack__score"><p id="smackNote"></p><p><b id="smackPoints"></b> <span id="smackNext"></span></p><div class="meter" aria-hidden="true"><i id="smackBar"></i></div></div>
+  <button class="btn btn--gold smack__tak" id="smackTak">Tak, I er for søde!</button>
+  <i class="smack__print" aria-hidden="true"><svg><use href="#lips"/></svg></i><i class="smack__print" aria-hidden="true"><svg><use href="#lips"/></svg></i>
+  <i class="smack__print" aria-hidden="true"><svg><use href="#lips"/></svg></i><i class="smack__print" aria-hidden="true"><svg><use href="#lips"/></svg></i>
+  <button class="smack__x" id="smackClose" aria-label="Luk">✕</button>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div id="live" class="sr" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

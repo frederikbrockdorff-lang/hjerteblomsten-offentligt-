@@ -1,0 +1,16 @@
+{
+  "name": "Hjerteblomsten",
+  "short_name": "Hjerteblomsten",
+  "description": "Husk mors dag og fars dag, find en blomsterhandler, og blad i turistbrochurerne.",
+  "lang": "da",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffc4dc",
+  "theme_color": "#7a0030",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
